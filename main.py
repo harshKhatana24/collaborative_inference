@@ -146,7 +146,6 @@ def do_computation(Nx0, W, F):
                         wi_final = w_i
                         fi_final = f_i
 
-
         #we will store best value
         Wi_list.append(wi_final)
         Fi_list.append(fi_final)
