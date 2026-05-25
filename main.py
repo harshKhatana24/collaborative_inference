@@ -160,20 +160,36 @@ def do_computation(Nx0, W, F):
     return UxNx0,Wi_list,Fi_list
 
 
-def SRA():
+# def SRA():
+#     print("SRA")
+#
+#     #input lenge=offloading devices(Nx0),
+#     # total bandwidth(W), total computation(F)
+#     Nx0=int(input("enter no. of offloading devices: "))
+#     W=float(input("enter total bandwidth: "))
+#     F=float(input("enter total computation: "))
+#
+#     print(Nx0,W,F)
+#
+#     #expected output
+#     #The utility(UxNx0), bandwidth allocation(Wi_list), computation allocation(Fi_list)
+#     return do_computation(Nx0,W, F)
+
+
+
+
+
+#defnation for SUM
+def SRA(i,W,F):
     print("SRA")
 
-    #input lenge=offloading devices(Nx0),
-    # total bandwidth(W), total computation(F)
-    Nx0=int(input("enter no. of offloading devices: "))
-    W=float(input("enter total bandwidth: "))
-    F=float(input("enter total computation: "))
-
-    print(Nx0,W,F)
+    print(i,W,F)
 
     #expected output
     #The utility(UxNx0), bandwidth allocation(Wi_list), computation allocation(Fi_list)
-    return do_computation(Nx0,W, F)
+    return do_computation(i,W, F)
+
+
 
 if __name__ == '__main__':
     UxNx0, Wi_list,Fi_list=SRA()
